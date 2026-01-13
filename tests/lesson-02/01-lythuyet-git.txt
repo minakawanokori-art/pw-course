@@ -1,0 +1,18 @@
+1. git init
+- Dùng để khởi tạo một Git repository mới.
+- Tạo thư mục .git để Git quản lý lịch sử thay đổi của project.
+
+2. git add <file_name>
+- Thêm một file cụ thể vào staging area.
+- Chuẩn bị file đó để commit.
+
+Ví dụ:
+git add index.html
+
+3. git add .
+- Thêm TẤT CẢ các file đã thay đổi vào staging area.
+- Dùng khi muốn commit toàn bộ thay đổi.
+
+4. git commit -m "message"
+- Lưu các thay đổi đã được add vào repository.
+- "message" là nội dung mô tả ngắn gọn thay đổi trong commit.
