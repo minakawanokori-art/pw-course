@@ -1,0 +1,27 @@
+1. git commit --amend
+Lệnh này dùng để chỉnh sửa commit gần nhất.
+
+Cách dùng: Khi bạn vừa commit xong nhưng chợt nhận ra mình quên chưa lưu một file, hoặc muốn sửa nội dung trong code của commit đó.
+
+Hoạt động: Bạn chỉ cần thực hiện thay đổi file, chạy git add, sau đó gõ git commit --amend. Git sẽ "gộp" những thay đổi mới này vào chính commit vừa thực hiện thay đổi thay vì tạo ra một commit mới. Trình soạn thảo văn bản sẽ hiện lên để bạn sửa lại nội dung message nếu muốn.
+
+2. git commit --amend -m "<message>"
+Đây là phiên bản rút gọn của lệnh trên, dùng khi bạn chỉ muốn đổi tên (message) của commit gần nhất.
+
+Cách dùng: Nếu bạn gõ nhầm lỗi chính tả hoặc muốn viết lại nội dung mô tả commit cho rõ nghĩa hơn mà không muốn mở trình soạn thảo.
+
+Lưu ý: Chỉ dùng lệnh này khi bạn chưa push commit đó lên server chung. Nếu đã push, việc sửa lịch sử có thể gây xung đột cho các thành viên khác.
+
+3. git restore --staged <file>
+Lệnh này dùng để loại bỏ một file ra khỏi khu vực chờ (Staging Area).
+
+Ngữ cảnh: Bạn lỡ gõ git add . và đưa cả những file "rác" hoặc file không liên quan vào danh sách chuẩn bị commit.
+
+Hoạt động: Nó sẽ đưa file từ trạng thái Staged (đã add) quay lại trạng thái Modified (chưa add). Nội dung code trong file của bạn vẫn được giữ nguyên, không bị mất đi.
+
+4. git reset HEAD~1
+Lệnh này dùng để hủy bỏ commit gần nhất và đưa các thay đổi quay lại Working Directory.
+
+Cấu trúc: HEAD~1 nghĩa là lùi lại 1 vị trí so với vị trí hiện tại của con trỏ HEAD.
+
+Hoạt động: * Commit gần nhất sẽ bị xóa khỏi lịch sử.
